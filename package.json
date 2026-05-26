@@ -1,0 +1,20 @@
+{
+  "name": "hogans-great-sandwiches",
+  "version": "1.0.0",
+  "description": "Hogan's Great Sandwiches — A Gainesville institution since 1983. Home of the best subs, cold beer, and Gator spirit in Florida.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "express": "^4.21.0",
+    "helmet": "^8.0.0"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

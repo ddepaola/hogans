@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Menu | Hogan's Great Sandwiches — Gainesville, FL</title>
+  <meta name="description" content="Hogan's complete menu: 25 hero combinations, specialty favorites, fresh salads, deli favorites, draft beer, bottled imports from 20 countries, daily specials, and happy hour. Est. 1983 on NW 13th Street in Gainesville, FL.">
+  <meta name="keywords" content="Hogan's menu, sandwiches Gainesville, subs, deli, heroes, beer selection, happy hour, Tour the World, NW 13th St, 32609">
+  <link rel="canonical" href="https://hogansgreatsandwiches.com/menu">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Menu | Hogan's Great Sandwiches — Gainesville, FL">
+  <meta property="og:description" content="25 hero combos, specialty sandwiches, fresh salads, draft beer, and 20-country import bottle list. Happy Hour 3-7pm weekdays.">
+  <meta property="og:url" content="https://hogansgreatsandwiches.com/menu">
+  <meta property="og:image" content="https://hogansgreatsandwiches.com/images/sandwich-beer.jpg">
+  <meta property="og:image:alt" content="Hogan's Great Sandwiches menu — fresh hero with cold beer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Menu | Hogan's Great Sandwiches — Gainesville, FL">
+  <meta name="twitter:description" content="25 hero combos, specialty sandwiches, fresh salads, draft beer, and 20-country import bottle list.">
+  <meta name="twitter:image" content="https://hogansgreatsandwiches.com/images/sandwich-beer.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MenuPage",
+    "name": "Hogan's Great Sandwiches Menu",
+    "description": "Complete menu: 25 hero combinations, specialty favorites, fresh salads, deli favorites, draft beer, and bottled imports from 20 countries.",
+    "url": "https://hogansgreatsandwiches.com/menu"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+  <link rel="apple-touch-icon" href="/images/favicon.svg">
+
+  <style>
+    .menu-hero {
+      margin-top: var(--header-height);
+      background: linear-gradient(135deg, var(--uf-blue) 0%, var(--uf-blue-dark) 100%);
+      color: var(--white);
+      padding: 3rem 1.5rem 1.5rem;
+      text-align: center;
+    }
+    .menu-hero h1 { font-size: clamp(2rem,5vw,3rem); }
+    .menu-hero h1 .accent { color: var(--gator-orange); }
+    .menu-hero p { color: rgba(255,255,255,0.8); max-width: 650px; margin: 0.5rem auto 0; font-size:1.05rem; }
+    .menu-hero-image { max-width:500px; margin:1.5rem auto 0; border-radius:12px; overflow:hidden; border:4px solid var(--gator-orange); }
+
+    /* Hero tables */
+    .hero-table { width:100%; border-collapse:collapse; font-size:0.92rem; margin-top:0.5rem; }
+    .hero-table thead th { background:var(--uf-blue); color:var(--white); padding:0.5rem 0.75rem; text-align:left; font-family:var(--font-heading); text-transform:uppercase; font-size:0.85rem; letter-spacing:0.03em; }
+    .hero-table thead th:not(:first-child) { text-align:center; width:65px; }
+    .hero-table tbody td { padding:0.4rem 0.75rem; border-bottom:1px solid var(--gray-200); vertical-align:top; }
+    .hero-table tbody td:not(:first-child) { text-align:center; font-weight:700; color:var(--gator-orange); white-space:nowrap; }
+    .hero-table tbody tr:hover { background:rgba(250,70,22,0.04); }
+    .hero-table .hero-name { font-weight:600; }
+    .hero-table .hero-desc { font-size:0.82rem; color:var(--gray-600); font-weight:400; }
+
+    /* Beer section */
+    .beer-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(180px,1fr)); gap:0.75rem 1.5rem; }
+    .beer-country { break-inside:avoid; }
+    .beer-country h4 { color:var(--gator-orange); font-size:0.9rem; margin-bottom:0.15rem; text-transform:uppercase; letter-spacing:0.05em; }
+    .beer-country p { font-size:0.9rem; color:var(--dark); line-height:1.5; }
+
+    /* Daily specials table */
+    .daily-specials { display:grid; grid-template-columns:repeat(7,1fr); gap:0.75rem; text-align:center; }
+    .daily-specials .day-card { background:var(--white); border-radius:8px; padding:1rem 0.5rem; box-shadow:0 2px 8px rgba(0,0,0,0.06); }
+    .daily-specials .day-card .day-name { font-family:var(--font-heading); font-weight:700; color:var(--uf-blue); text-transform:uppercase; font-size:0.85rem; margin-bottom:0.5rem; }
+    .daily-specials .day-card .day-deal { font-size:0.8rem; color:var(--dark); line-height:1.4; }
+
+    .draft-table { width:100%; border-collapse:collapse; font-size:0.9rem; }
+    .draft-table th { background:var(--uf-blue); color:var(--white); padding:0.5rem; text-align:center; font-family:var(--font-heading); text-transform:uppercase; font-size:0.8rem; }
+    .draft-table td { padding:0.4rem 0.5rem; text-align:center; border-bottom:1px solid var(--gray-200); }
+    .draft-table .size-col { text-align:left; font-weight:600; }
+
+    @media (max-width:768px) {
+      .daily-specials { grid-template-columns:repeat(auto-fill, minmax(140px,1fr)); }
+      .hero-table { font-size:0.82rem; }
+      .hero-table thead th:not(:first-child) { width:50px; }
+      .beer-grid { grid-template-columns:repeat(auto-fill, minmax(150px,1fr)); }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header" role="banner">
+    <div class="nav-container">
+      <a href="/" class="nav-logo" aria-label="Hogan's Great Sandwiches Home">
+        <span class="nav-logo-icon" aria-hidden="true">🥪</span>
+        <span>Hogan's</span>
+      </a>
+      <button class="mobile-menu-btn" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </button>
+      <nav role="navigation" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/menu" class="active">Menu</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Menu Hero -->
+    <section class="menu-hero">
+      <div class="container">
+        <h1>Our <span class="accent">Menu</span></h1>
+        <p>Every hero built to order since 1983. Fresh-baked bread, premium deli meats, and all the fixings — on white or wheat sub rolls.</p>
+        <div class="menu-hero-image">
+            <img src="/images/sandwich-beer.jpg" alt="A Hogan's hero sub with cold draft beer" width="500" height="333" loading="eager">
+          <p style="margin-top:1rem;">
+            <a href="/images/hogans-menu.pdf" class="menu-pdf-link" download>
+              <span aria-hidden="true">📄</span> Download Printable Menu (PDF)
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Heros Section -->
+    <section class="section">
+      <div class="container">
+        <div class="menu-categories" style="gap:2rem;">
+
+          <!-- Combination Heros -->
+          <div class="menu-category">
+            <h3>Combination Heros</h3>
+            <p class="menu-desc">All heros include mayo, mustard, lettuce, tomato, onion, pickle, black olives, hot/sweet/banana peppers, oregano, and oil &amp; vinegar on your choice of white or wheat sub roll. <em>Breads: White, Rye, Whole Wheat, Onion Roll, Pumpernickel (+$.50). Cheeses: Provolone, Muenster, Cheddar, Swiss, American, Mozzarella.</em></p>
+            <p class="menu-desc" style="color:var(--gator-orange);">Extra Cheese: 6" $2.00 | 8" $2.25 | 12" $2.75 &nbsp;&bull;&nbsp; Extra Meat/Bacon: 6" $1.50 | 8" $1.75 | 12" $2.25</p>
+
+            <table class="hero-table">
+              <thead><tr><th>#</th><th>Hero</th><th>6"</th><th>8"</th><th>12"</th></tr></thead>
+              <tbody>
+                <tr><td>1</td><td><span class="hero-name">The Big Combo</span><br><span class="hero-desc">Ham, Cappicola, Salami, Proscuittini, Provolone</span></td><td>$7.25</td><td>$9.60</td><td>$12.55</td></tr>
+                <tr><td>2</td><td><span class="hero-name">Ham, Cappicola &amp; Salami</span><br><span class="hero-desc">Ham, Cappicola, Salami, Provolone</span></td><td>$6.85</td><td>$9.25</td><td>$12.20</td></tr>
+                <tr><td>3</td><td><span class="hero-name">Ham &amp; Salami</span><br><span class="hero-desc">Ham, Salami, Provolone</span></td><td>$6.75</td><td>$9.15</td><td>$12.10</td></tr>
+                <tr><td>4</td><td><span class="hero-name">Ham &amp; Cappicola</span><br><span class="hero-desc">Ham, Cappicola, Provolone</span></td><td>$6.85</td><td>$9.25</td><td>$12.20</td></tr>
+                <tr><td>5</td><td><span class="hero-name">Ham &amp; Roast Beef</span><br><span class="hero-desc">Ham, Roast Beef, Provolone</span></td><td>$7.25</td><td>$9.60</td><td>$12.55</td></tr>
+                <tr><td>6</td><td><span class="hero-name">The Triple Threat</span><br><span class="hero-desc">Ham, Roast Beef, Turkey, Provolone</span></td><td>$7.25</td><td>$9.60</td><td>$12.55</td></tr>
+                <tr><td>7</td><td><span class="hero-name">Ham &amp; Turkey</span><br><span class="hero-desc">Ham, Turkey, Provolone</span></td><td>$6.95</td><td>$9.30</td><td>$12.25</td></tr>
+                <tr><td>8</td><td><span class="hero-name">Roast Beef &amp; Turkey</span><br><span class="hero-desc">Roast Beef, Turkey, Provolone</span></td><td>$7.25</td><td>$9.60</td><td>$12.55</td></tr>
+                <tr><td>9</td><td><span class="hero-name">Bologna &amp; Cooked Salami</span><br><span class="hero-desc">Bologna, Cooked Salami, Provolone</span></td><td>$6.50</td><td>$9.05</td><td>$12.00</td></tr>
+                <tr><td>10</td><td><span class="hero-name">Three Cheese Special</span><br><span class="hero-desc">Choice of Three Cheeses</span></td><td>$6.95</td><td>$8.45</td><td>$11.75</td></tr>
+                <tr><td>11</td><td><span class="hero-name">Two Cheese Special</span><br><span class="hero-desc">Choice of Two Cheeses</span></td><td>$6.45</td><td>$7.95</td><td>$10.75</td></tr>
+                <tr><td>12</td><td><span class="hero-name">Pastrami &amp; Corned Beef</span><br><span class="hero-desc">Pastrami and Corned Beef (Hot or Cold), Provolone</span></td><td>$7.25</td><td>$9.60</td><td>$12.55</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Regular Heros -->
+          <div class="menu-category">
+            <h3>Regular Heros</h3>
+            <p class="menu-desc">Single meat with Provolone on your choice of white or wheat sub roll, loaded with all the standard fixings.</p>
+
+            <table class="hero-table">
+              <thead><tr><th>#</th><th>Hero</th><th>6"</th><th>8"</th><th>12"</th></tr></thead>
+              <tbody>
+                <tr><td>13</td><td><span class="hero-name">Ham</span></td><td>$6.85</td><td>$9.15</td><td>$12.05</td></tr>
+                <tr><td>14</td><td><span class="hero-name">Roast Beef</span></td><td>$7.25</td><td>$9.60</td><td>$12.55</td></tr>
+                <tr><td>15</td><td><span class="hero-name">Turkey Breast</span></td><td>$7.25</td><td>$9.60</td><td>$12.55</td></tr>
+                <tr><td>16</td><td><span class="hero-name">Hard Salami</span></td><td>$6.95</td><td>$9.30</td><td>$12.25</td></tr>
+                <tr><td>17</td><td><span class="hero-name">Cooked Salami</span></td><td>$6.50</td><td>$8.80</td><td>$11.75</td></tr>
+                <tr><td>18</td><td><span class="hero-name">Proscuittini</span></td><td>$7.25</td><td>$9.60</td><td>$12.55</td></tr>
+                <tr><td>19</td><td><span class="hero-name">Cappicola</span></td><td>$7.25</td><td>$9.60</td><td>$12.55</td></tr>
+                <tr><td>20</td><td><span class="hero-name">Bologna</span></td><td>$6.50</td><td>$8.80</td><td>$11.75</td></tr>
+                <tr><td>21</td><td><span class="hero-name">Corned Beef</span></td><td>$7.25</td><td>$9.60</td><td>$12.55</td></tr>
+                <tr><td>22</td><td><span class="hero-name">Pastrami</span></td><td>$7.25</td><td>$9.60</td><td>$12.55</td></tr>
+                <tr><td>23</td><td><span class="hero-name">Egg Salad</span></td><td>$6.50</td><td>$8.80</td><td>$11.75</td></tr>
+                <tr><td>24</td><td><span class="hero-name">Tuna Salad</span></td><td>$7.05</td><td>$9.35</td><td>$12.35</td></tr>
+                <tr><td>25</td><td><span class="hero-name">Choice of One Cheese</span></td><td>$6.00</td><td>$7.50</td><td>$9.85</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Specialty Favorites -->
+          <div class="menu-category">
+            <h3>Specialty Favorites</h3>
+            <p class="menu-desc">House specialties that go beyond the standard hero.</p>
+
+            <table class="hero-table">
+              <thead><tr><th>Item</th><th>6"</th><th>8"</th><th>12"</th></tr></thead>
+              <tbody>
+                <tr><td><span class="hero-name">Meatball Sub</span></td><td>$7.05</td><td>$9.35</td><td>$12.05</td></tr>
+                <tr><td><span class="hero-name">Grilled Cuban</span></td><td>$6.75</td><td>$9.00</td><td>$11.85</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Deli Favorites -->
+          <div class="menu-category">
+            <h3>Deli Favorites</h3>
+            <p class="menu-desc">Served on your choice of fresh-baked bread with lettuce, tomato, pickle spear, chips, and your choice of cheese. <em>Dressings: Creamy Italian, Ranch, Thousand Island, Bleu Cheese, Honey Mustard, Oil &amp; Vinegar.</em></p>
+
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.5rem 2rem;">
+              <div class="menu-item"><div class="menu-item-name">Ham</div><div class="menu-item-price">$7.30</div></div>
+              <div class="menu-item"><div class="menu-item-name">Turkey Breast</div><div class="menu-item-price">$7.30</div></div>
+              <div class="menu-item"><div class="menu-item-name">Roast Beef</div><div class="menu-item-price">$7.30</div></div>
+              <div class="menu-item"><div class="menu-item-name">Corned Beef</div><div class="menu-item-price">$7.30</div></div>
+              <div class="menu-item"><div class="menu-item-name">Pastrami</div><div class="menu-item-price">$7.30</div></div>
+              <div class="menu-item"><div class="menu-item-name">Proscuittini</div><div class="menu-item-price">$7.30</div></div>
+              <div class="menu-item"><div class="menu-item-name">Cappicola</div><div class="menu-item-price">$7.30</div></div>
+              <div class="menu-item"><div class="menu-item-name">Grilled Chicken</div><div class="menu-item-price">$8.10</div></div>
+              <div class="menu-item"><div class="menu-item-name">Hard Salami</div><div class="menu-item-price">$7.15</div></div>
+              <div class="menu-item"><div class="menu-item-name">Egg Salad</div><div class="menu-item-price">$6.75</div></div>
+              <div class="menu-item"><div class="menu-item-name">Tuna Salad</div><div class="menu-item-price">$7.20</div></div>
+              <div class="menu-item"><div class="menu-item-name">Chicken Salad</div><div class="menu-item-price">$7.20</div></div>
+              <div class="menu-item"><div class="menu-item-name">B.L.T.</div><div class="menu-item-price">$8.10</div></div>
+              <div class="menu-item"><div class="menu-item-name">Hot Reuben</div><div class="menu-item-price">$8.00</div></div>
+              <div class="menu-item"><div class="menu-item-name">Grilled Cheese</div><div class="menu-item-price">$6.60</div></div>
+              <div class="menu-item"><div class="menu-item-name">Hot Rachel</div><div class="menu-item-price">$7.80</div></div>
+              <div class="menu-item"><div class="menu-item-name">Chicken Quesadilla</div><div class="menu-item-price">$8.35</div></div>
+            </div>
+          </div>
+
+          <!-- Salads -->
+          <div class="menu-category">
+            <h3>Fresh Salads</h3>
+            <p class="menu-desc">Choice of dressings: Creamy Italian, Ranch, Thousand Island, Bleu Cheese, Honey Mustard, Oil &amp; Vinegar.</p>
+
+            <div class="menu-item"><div><div class="menu-item-name">Antipasto Salad</div><div class="menu-item-desc">Lettuce, tomato, onions, salami, provolone, green olives, pepperoncini</div></div><div class="menu-item-price">$7.75</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Caesar Salad</div><div class="menu-item-desc">Romaine lettuce, parmesan cheese, seasoned croutons, Caesar dressing</div></div><div class="menu-item-price">$6.50</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Chicken Caesar</div><div class="menu-item-desc">Grilled chicken over romaine with parmesan, croutons, and Caesar dressing</div></div><div class="menu-item-price">$8.30</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Chef's Salad</div><div class="menu-item-desc">Lettuce, tomato, onions, sliced ham, turkey &amp; provolone, egg &amp; crackers</div></div><div class="menu-item-price">$7.75</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Grilled Chicken Salad</div><div class="menu-item-desc">Lettuce, tomato, onions, grilled chicken, egg &amp; crackers</div></div><div class="menu-item-price">$8.30</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Greek Salad</div><div class="menu-item-desc">Lettuce, onions, calamata olives, green olives, pepperoncini, feta cheese &amp; anchovies</div></div><div class="menu-item-price">$7.75</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Tossed Salad</div><div class="menu-item-desc">Lettuce, tomato, onions &amp; crackers</div></div><div class="menu-item-price">$4.00</div></div>
+
+            <p style="margin-top:1rem;font-weight:600;color:var(--uf-blue);">Salad Extras $.80 &bull; Pickle Spears 4 for $1.25 &bull; Add Chicken Breast $1.95</p>
+
+            <h4 style="margin-top:1.5rem;color:var(--uf-blue);">Deli Salads</h4>
+            <p style="color:var(--gray-600);">Potato, Macaroni &amp; Cole Slaw — 1/4 lb $1.05 | 1/2 lb $2.00 | 1 lb $2.75</p>
+
+            <h4 style="margin-top:1.5rem;color:var(--uf-blue);">Tomato Crowns</h4>
+            <p style="color:var(--gray-600);">With hard boiled egg, scoop of cottage cheese, pickle spears &amp; crackers</p>
+            <div class="menu-item"><div class="menu-item-name">Chicken Salad Crown</div><div class="menu-item-price">$7.45</div></div>
+            <div class="menu-item"><div class="menu-item-name">Tuna Salad Crown</div><div class="menu-item-price">$7.45</div></div>
+            <div class="menu-item"><div class="menu-item-name">Egg Salad Crown</div><div class="menu-item-price">$6.85</div></div>
+          </div>
+
+          <!-- Beverages -->
+          <div class="menu-category">
+            <h3>Beverages</h3>
+            <p class="menu-desc">Pepsi, Diet Pepsi, Mountain Dew, Dr. Pepper, Rootbeer, Sierra Mist, Hawaiian Punch, Lemonade, Iced Tea</p>
+            <div class="menu-item"><div class="menu-item-name">Small</div><div class="menu-item-price">$1.70</div></div>
+            <div class="menu-item"><div class="menu-item-name">Medium</div><div class="menu-item-price">$2.05</div></div>
+            <div class="menu-item"><div class="menu-item-name">Large</div><div class="menu-item-price">$2.50</div></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- BEER SECTION -->
+    <section class="section section-cream">
+      <div class="container">
+        <h2 class="section-title">Beer &amp; Drinks</h2>
+
+        <!-- Happy Hour -->
+        <div class="menu-category" style="margin-bottom:2rem;background:var(--uf-blue);color:var(--white);">
+          <h3 style="color:var(--gator-orange);border-color:var(--gator-orange);">Happy Hour — Mon-Fri 3-7 PM</h3>
+          <p style="font-size:1.1rem;margin-bottom:0.5rem;"><strong>Reduced Draft Beer Prices:</strong> Budweiser, Bud Light, Busch Light, Coors Light, Miller Lite, Michelob Ultra <strong style="color:var(--gator-orange);">$4.00</strong></p>
+          <p style="font-size:0.9rem;color:rgba(255,255,255,0.7);">Specialty Domestic Beers $4.25 &bull; Non-Alcoholic Beers $3.25 &bull; O'Douls NA available</p>
+          <p style="font-size:1rem;margin-top:0.5rem;"><strong style="color:var(--gator-orange);">$1.75 Domestic Draft Every Mon-Fri, 2-3 PM!</strong></p>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.6);margin-top:0.25rem;">Truly Lemonade, Twisted Tea, White Claw, Nütrl also available</p>
+        </div>
+
+        <!-- Icy Draft Beer -->
+        <div class="menu-category" style="margin-bottom:2rem;">
+          <h3>Icy Draft Beer</h3>
+          <table class="draft-table">
+            <thead>
+              <tr><th>Size</th><th>Domestic</th><th>Import / Specialty</th><th>Craft / Rotating Tap</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="size-col">10 oz Mug</td><td>$2.25</td><td>$3.00</td><td>$3.50</td></tr>
+              <tr><td class="size-col">16 oz Pint</td><td>—</td><td>$4.00</td><td>$4.50</td></tr>
+              <tr><td class="size-col">28 oz Mug</td><td>$4.50</td><td>$5.75</td><td>$7.00</td></tr>
+              <tr><td class="size-col">60 oz Pitcher</td><td>$8.75</td><td>$10.50</td><td>$13.00</td></tr>
+            </tbody>
+          </table>
+          <p style="margin-top:0.75rem;color:var(--gray-600);font-size:0.9rem;">Domestic Drafts: Budweiser, Bud Light, Yuengling. Ask about our rotating craft tap.</p>
+        </div>
+
+        <!-- Bottled Beer -->
+        <div class="menu-category" style="margin-bottom:2rem;">
+          <h3>Bottled Beer</h3>
+          <p><strong>Domestic Bottles — $3.50:</strong> Budweiser, Bud Light, Yuengling</p>
+          <p style="margin-top:0.25rem;"><strong>Imports &amp; Specialties:</strong> Angry Orchard, Big Nose, Guinness, Harp, Stella Artois, Stump Knocker</p>
+          <p style="margin-top:0.5rem;"><strong>Wine — $4.00 individual bottles:</strong> Barefoot Chardonnay, White Zinfandel, Cabernet Sauvignon, Pinot Grigio</p>
+        </div>
+
+        <!-- Tour the World -->
+        <div class="menu-category" style="margin-bottom:2rem;">
+          <h3>Tour the World — "In the Bomb Shelter"</h3>
+          <p class="menu-desc">Buy one import bottle for every country on your Tour the World card and earn a World Tour T-shirt! (upon availability). <strong>Bottled Import Beers $4.50</strong> excluding specialties.</p>
+          <div class="beer-grid">
+            <div class="beer-country"><h4>🇦🇺 Australia</h4><p>Foster's Oil Cans ($7.00)</p></div>
+            <div class="beer-country"><h4>🇧🇪 Belgium</h4><p>Hoegaarden, Stella Artois</p></div>
+            <div class="beer-country"><h4>🇨🇦 Canada</h4><p>Labatt Blue, Moosehead</p></div>
+            <div class="beer-country"><h4>🇨🇷 Costa Rica</h4><p>Imperial</p></div>
+            <div class="beer-country"><h4>🇨🇿 Czech Republic</h4><p>Pilsner Urquell</p></div>
+            <div class="beer-country"><h4>🇩🇰 Denmark</h4><p>Carlsberg, Elephant</p></div>
+            <div class="beer-country"><h4>🏴󠁧󠁢󠁥󠁮󠁧󠁿 England</h4><p>Boddington ($4.50), Bass Ale, Samuel Smith (Pale Ale, Nut Brown, Oatmeal Stout, Taddy Porter, India Pale Ale $5.50)</p></div>
+            <div class="beer-country"><h4>🇫🇷 France</h4><p>Kronenbourg 1664 Blanc</p></div>
+            <div class="beer-country"><h4>🇩🇪 Germany</h4><p>Spaten Premium, Spaten Optimator, Becks, St. Pauli Girl</p></div>
+            <div class="beer-country"><h4>🇳🇱 Holland</h4><p>Heineken</p></div>
+            <div class="beer-country"><h4>🇮🇸 Iceland</h4><p>Einstok Arctic Pale Ale, Icelandic Porter, Icelandic White Ale</p></div>
+            <div class="beer-country"><h4>🇮🇪 Ireland</h4><p>Guinness</p></div>
+            <div class="beer-country"><h4>🇮🇹 Italy</h4><p>Peroni</p></div>
+            <div class="beer-country"><h4>🇯🇲 Jamaica</h4><p>Red Stripe</p></div>
+            <div class="beer-country"><h4>🇲🇽 Mexico</h4><p>Corona, Dos Equis, Dos Equis Amber, Modelo</p></div>
+            <div class="beer-country"><h4>🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland</h4><p>Innis &amp; Gunn Original</p></div>
+            <div class="beer-country"><h4>🇸🇪 Sweden</h4><p>Wells Banana Bread</p></div>
+            <div class="beer-country"><h4>🇹🇹 Trinidad</h4><p>Carib 12 oz can</p></div>
+            <div class="beer-country"><h4>🇹🇷 Turkey</h4><p>Efes Pilsner</p></div>
+          </div>
+        </div>
+
+        <!-- Daily Beer Specials -->
+        <div class="menu-category">
+          <h3>Daily Beer Specials</h3>
+          <div class="daily-specials">
+            <div class="day-card">
+              <div class="day-name">Mon</div>
+              <div class="day-deal">Happy Hour All Day!<br><strong>.50 Off All Domestic Bottles</strong></div>
+            </div>
+            <div class="day-card">
+              <div class="day-name">Tue</div>
+              <div class="day-deal">German Beer Day<br><strong>.50 Off German Bottled Beer</strong></div>
+            </div>
+            <div class="day-card">
+              <div class="day-name">Wed</div>
+              <div class="day-deal"><strong>$2.00 Black &amp; Tan</strong><br>.50 Off Irish Bottles</div>
+            </div>
+            <div class="day-card">
+              <div class="day-name">Thu</div>
+              <div class="day-deal"><strong>.50 Off All Import Bottles</strong></div>
+            </div>
+            <div class="day-card">
+              <div class="day-name">Fri</div>
+              <div class="day-deal">Mexican Beer Day<br><strong>.75 Off Mexican Bottled Beers</strong></div>
+            </div>
+            <div class="day-card">
+              <div class="day-name">Sat</div>
+              <div class="day-deal">Wear Your Gator T-Shirt<br><strong>.50 Off All Pitchers</strong></div>
+            </div>
+            <div class="day-card">
+              <div class="day-name">Sun</div>
+              <div class="day-deal">Wear Your Hogan's T-Shirt<br><strong>Happy Hour All Day!</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-note">
+          Prices subject to change. Call (352) 376-6224 for daily specials or to place a pickup order. "Eat Happy!"
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <h2>Call In Your Order!</h2>
+        <p>We believe in personal service — give us a ring and we'll have your food ready when you arrive.</p>
+        <a href="tel:+13523766224" class="btn btn-primary">Call (352) 376-6224</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Hogan's Great Sandwiches</h3>
+          <p>Est. 1983 — 25 hero combos, cold beer from 20 countries, and unbeatable Gator spirit. Big Lots Plaza, 2327 NW 13th St, Gainesville, FL.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/menu">Menu</a></li>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="tel:+13523766224">(352) 376-6224</a></li>
+            <li><a href="mailto:info@hogansgreatsandwiches.com">Email Us</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=169813959699626" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.yelp.com/biz/hogans-great-sandwiches-gainesville" target="_blank" rel="noopener">Yelp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Hogan's Great Sandwiches. All rights reserved. Made with <span class="gator-heart" aria-label="love">🧡💙</span> in Gainesville, Florida.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FFZZVSZ0QV"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FFZZVSZ0QV');</script>
+</body>
+</html>

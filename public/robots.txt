@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://hogansgreatsandwiches.com/sitemap.xml
+
+# Disallow admin paths (none currently, but future-proofing)
+Disallow: /api/

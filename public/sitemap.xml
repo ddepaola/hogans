@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://hogansgreatsandwiches.com/</loc>
+    <lastmod>2026-05-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://hogansgreatsandwiches.com/images/hero-sandwich.jpg</image:loc>
+      <image:caption>Hogan's Great Sandwiches — Fresh deli subs in Gainesville, FL since 1983</image:caption>
+      <image:title>Hogan's Great Sandwiches Hero Sandwich</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hogansgreatsandwiches.com/menu</loc>
+    <lastmod>2026-05-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://hogansgreatsandwiches.com/images/sandwich2.jpg</image:loc>
+      <image:caption>Hogan's menu — fresh heroes, subs, salads, and beer</image:caption>
+      <image:title>Hogan's Great Sandwiches Menu</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hogansgreatsandwiches.com/about</loc>
+    <lastmod>2026-05-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://hogansgreatsandwiches.com/images/lunch-rush.jpg</image:loc>
+      <image:caption>Inside Hogan's Great Sandwiches on NW 13th Street, Gainesville</image:caption>
+      <image:title>Hogan's Great Sandwiches Interior</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hogansgreatsandwiches.com/contact</loc>
+    <lastmod>2026-05-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
